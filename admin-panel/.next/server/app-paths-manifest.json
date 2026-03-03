@@ -1,0 +1,11 @@
+{
+  "/agendamentos/page": "app/agendamentos/page.js",
+  "/avisos/page": "app/avisos/page.js",
+  "/colaboradores/page": "app/colaboradores/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/espacos/page": "app/espacos/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/login/page": "app/login/page.js",
+  "/moradores/page": "app/moradores/page.js",
+  "/painel/page": "app/painel/page.js"
+}

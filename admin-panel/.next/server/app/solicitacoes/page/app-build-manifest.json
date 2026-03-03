@@ -1,0 +1,25 @@
+{
+  "pages": {
+    "/solicitacoes/page": [
+      "static/chunks/22276_next_dist_06dfba62._.js",
+      "static/chunks/OneDrive_Desktop_ADS_admin-panel_app_favicon_ico_mjs_89205713._.js",
+      "static/chunks/[root-of-the-server]__c5a84bf4._.css",
+      "static/chunks/22276_3303e0b9._.js",
+      "static/chunks/OneDrive_Desktop_ADS_admin-panel_bd017af0._.js",
+      "static/chunks/OneDrive_Desktop_ADS_admin-panel_app_layout_tsx_8fe3ac72._.js",
+      "static/chunks/22276_next_dist_client_components_builtin_global-error_bb75f2ff.js",
+      "static/chunks/22276_primereact_a71c74d7._.js",
+      "static/chunks/OneDrive_Desktop_ADS_admin-panel_5efa4352._.js",
+      "static/chunks/OneDrive_Desktop_ADS_admin-panel_app_solicitacoes_page_tsx_bb75f2ff._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_28d33784._.js",
+      "static/chunks/22276_next_dist_compiled_react-dom_78360b92._.js",
+      "static/chunks/22276_next_dist_compiled_next-devtools_index_10b1166d.js",
+      "static/chunks/22276_next_dist_compiled_f2664769._.js",
+      "static/chunks/22276_next_dist_client_163ba173._.js",
+      "static/chunks/22276_next_dist_86aa1f4a._.js",
+      "static/chunks/22276_@swc_helpers_cjs_ac39f487._.js",
+      "static/chunks/OneDrive_Desktop_ADS_admin-panel_a0ff3932._.js",
+      "static/chunks/turbopack-OneDrive_Desktop_ADS_admin-panel_dac330c1._.js"
+    ]
+  }
+}

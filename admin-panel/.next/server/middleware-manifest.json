@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/OneDrive_Desktop_ADS_admin-panel_8334def1._.js",
+        "server/edge/chunks/[root-of-the-server]__9afec31b._.js",
+        "server/edge/chunks/turbopack-OneDrive_Desktop_ADS_admin-panel_edge-wrapper_080df0e1.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next|api|favicon.ico).*))(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/((?!_next|api|favicon.ico).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ZIVkm9NXddeAquflvMZ/RSC3/QYxHwCbDVpX49FMieI=",
+        "__NEXT_PREVIEW_MODE_ID": "188678d396fa3d45855b8d994c183067",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "3d240e9381c3f2f536be87422e82b06489e18258e7e989aaa64f26a48f00b938",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "a48d4763f24895d3c84dbce3b6384fe6a72c4603592cbd3ec7087d5698478aa7"
+      }
+    }
+  },
+  "sortedMiddleware": [
+    "/"
+  ],
+  "functions": {}
+}
